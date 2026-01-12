@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shrouk Ahmed - Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    :root {
+      --black: #1a1a1a;
+      --purple-dark: #5a189a;
+      --purple-light: #9d4edd;
+      --beige: #fdf6ec;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Poppins", "Segoe UI", sans-serif;
+      display: flex;
+      background: var(--black-);
+      color: var(--black);
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 220px;
+      background: var(--black);
+      color: white;
+      height: 100vh;
+      position: fixed;
+      top: 0;
+      left: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 30px 15px;
+    }
+
+    .sidebar h1 {
+      font-size: 24px;
+      margin-bottom: 30px;
+      text-transform: uppercase;
+      background: linear-gradient(45deg, var(--purple-dark), var(--purple-light));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .sidebar a {
+      color: #eee;
+      text-decoration: none;
+      display: block;
+      margin: 12px 0;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .sidebar a:hover {
+      color: var(--purple-light);
+    }
+
+    /* Main Content */
+    .main {
+      margin-left: 220px;
+      padding: 40px;
+      width: 100%;
+    }
+
+    section {
+      padding: 60px 30px;
+      margin-bottom: 40px;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    }
+
+    section h2 {
+      background: linear-gradient(45deg, var(--purple-dark), var(--purple-light));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 20px;
+      text-align: center;
+      font-size: 28px;
+    }
+
+    /* Home */
+    .home {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      background: linear-gradient(120deg, #fff, var(--beige));
+    }
+
+    .home img {
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+
+    /* Skills Bar */
+    .bar {
+      background: #eee;
+      border-radius: 20px;
+      overflow: hidden;
+      height: 12px;
+      margin-bottom: 12px;
+    }
+    .level { height: 100%; border-radius: 20px; }
+    .html { width: 90%; background: linear-gradient(90deg, var(--purple-dark), var(--purple-light)); }
+    .js { width: 75%; background: #f7df1e; }
+    .react { width: 70%; background: #61dafb; }
+    .git { width: 65%; background: #f1502f; }
+    .python { width: 60%; background: #3776ab; }
+    .ml { width: 50%; background: #4caf50; }
+    .figma { width: 65%; background: #a259ff; }
+
+    /* Project Card */
+    .project-card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      margin: 20px auto;
+      max-width: 500px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(90,24,154,0.3);
+    }
+    .project-card h3 { 
+      background: linear-gradient(45deg, var(--purple-dark), var(--purple-light));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .project-card a {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .btn.github { background: var(--purple-dark); color: #fff; }
+    .btn.github:hover { background: var(--purple-light); }
+    .btn.demo { border: 2px solid var(--purple-dark); color: var(--purple-dark); }
+    .btn.demo:hover { background: var(--purple-dark); color: #fff; }
+
+    /* Contact */
+    .contact-section ul { list-style: none; padding: 0; }
+    .contact-section li { margin: 10px 0; font-size: 16px; }
+    .social-links .btn { margin: 0 10px; }
+  </style>
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h1>Portfolio</h1>
+    <a href="#home"><i class="fa-solid fa-house"></i> Home</a>
+    <a href="#about"><i class="fa-solid fa-user"></i> About</a>
+    <a href="#skills"><i class="fa-solid fa-code"></i> Skills</a>
+    <a href="#projects"><i class="fa-solid fa-diagram-project"></i> Projects</a>
+    <a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main">
+
+    <!-- Home -->
+    <section id="home" class="home">
+      <img src="image/ae87430f-936e-4c07-86a2-2993b3e9047e.jpg">
+      <div>
+        <h2>Shrouk Ahmed Ramdan</h2>
+        <h3>💻 Front-End Developer | 🤖 AI Student</h3>
+        <p>Passionate about merging creativity with technology and exploring the world of Artificial Intelligence.</p>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I’m Shrouk Ahmed 👩‍💻, a second-year student at the Faculty of Computers and Artificial Intelligence, majoring in AI.  
+        Alongside my studies, I’m pursuing a diploma in Front-End Development because I believe great technology is not just about algorithms, but also about delivering seamless user experiences.
+      </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <h2>🚀 Skills</h2>
+      <p>Front-End Development</p>
+      <div class="bar"><div class="level html"></div></div>
+      <p>JavaScript (ES6+)</p>
+      <div class="bar"><div class="level js"></div></div>
+      <p>React.js</p>
+      <div class="bar"><div class="level react"></div></div>
+      <p>Git & GitHub</p>
+      <div class="bar"><div class="level git"></div></div>
+      <p>Python</p>
+      <div class="bar"><div class="level python"></div></div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2>📂 Projects</h2>
+      <div class="project-card">
+        <h3>TASK BROWN CUP</h3>
+        <p>A responsive front-end project with clean design and focus on UX.</p>
+        <p><strong>Tech:</strong> HTML, CSS</p>
+        <a href="https://github.com/shroukahmed7574-dev/TASK----BROWN-CUP" target="_blank" class="btn github">GitHub</a>
+        <a href=" https://shroukahmed7574-dev.github.io/TASK----BROWN-CUP/" target="_blank" class="btn demo">Live Demo</a>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact-section">
+      <h2>📬 Contact Me</h2>
+      <ul>
+        <li><i class="fa-solid fa-envelope"></i> <a href="mailto:shroukahmed7574@gmail.com">shroukahmed7574@gmail.com</a></li>
+        <li><i class="fa-solid fa-phone"></i> <a href="tel:01154809093">01154809093</a></li>
+      </ul>
+      <div class="social-links">
+        <a href="https://github.com/shroukahmed7574-dev" target="_blank" class="btn github"><i class="fa-brands fa-github"></i> GitHub</a>
+        <a href="https://www.linkedin.com/" target="_blank" class="btn demo"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>
